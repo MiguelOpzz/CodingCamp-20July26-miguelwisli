@@ -1,0 +1,571 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold static file structure and HTML shell": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894384634
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784895798669
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896002653
+      }
+    ],
+    "2.1 Implement `generateId()` using `crypto.randomUUID()` with a timestamp+random fallback": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894384895
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894399669
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894465606
+      }
+    ],
+    "2.2 Implement `saveTransactions`, `loadTransactions`, `saveCategories`, `loadCategories`, `saveSettings`, `loadSettings` — all using the `ebv_transactions`, `ebv_categories`, `ebv_settings` keys": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385005
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894475056
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894619783
+      }
+    ],
+    "2.4 Implement `initApp` to load all state, apply theme, populate dropdowns, and render all UI sections": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385115
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894479582
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894625893
+      }
+    ],
+    "3.1 Implement `validateTransaction(formData)` returning `{ valid: boolean, errors: string[] }`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385179
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894636074
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896045092
+      }
+    ],
+    "3.3 Implement `handleFormSubmit(event)` — call `validateTransaction`, show inline errors per field on failure, call `createTransaction` + persist + re-render on success, then call `clearForm()`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385246
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896082935
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896520528
+      }
+    ],
+    "4.1 Implement `createTransaction(formData)` returning a `Transaction` object": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385317
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894643907
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896055634
+      }
+    ],
+    "4.3 Implement `deleteTransaction(id)` — filter from state, persist, re-render; silently no-op for unknown ids": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385387
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896090324
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896506177
+      }
+    ],
+    "4.4 Implement `calculateBalance(transactions)` returning `{ total, income, expenses }`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385455
+      },
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894649282
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896050466
+      }
+    ],
+    "4.6 Implement `formatCurrency(amount)` returning strings of the form `\"$X.XX\"` or `\"-$X.XX\"`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385532
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784895599649
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784895754637
+      }
+    ],
+    "5. Checkpoint — Ensure all tests pass, ask the user if questions arise.": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385679
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898019757
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898073977
+      }
+    ],
+    "6.1 Implement `renderBalance()` — compute balance, update DOM elements, apply green/red color class based on sign": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385809
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896099125
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896489034
+      }
+    ],
+    "6.2 Implement `renderTransactionList(filter)` — render reverse-chronological list items with amount (green/red), description, category badge, date, and delete button; show empty-state message when list is empty; support optional `{ month, category }` filter": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894385932
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896541912
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784897984642
+      }
+    ],
+    "6.4 Implement `renderChart(transactions)` using the Canvas API": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386018
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896106070
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896495699
+      }
+    ],
+    "6.6 Add canvas fallback: detect missing Canvas API support and show the fallback message \"Chart not supported in this browser\"": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386144
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896118054
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896512863
+      }
+    ],
+    "7.1 Implement `loadCategories()` and `saveCategories(categories)` — default to the seven built-in categories when storage is empty": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386239
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784895604467
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784895761706
+      }
+    ],
+    "7.2 Implement `addCategory(name)` — trim, validate (non-empty, ≤ 30 chars, case-insensitive uniqueness check), push to state, save, repopulate dropdowns": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386309
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896527576
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784897949937
+      }
+    ],
+    "7.4 Implement `deleteCategory(name)` — block deletion if any transaction references the category, otherwise remove from state and save": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386392
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898088252
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898441418
+      }
+    ],
+    "7.6 Implement `populateCategoryDropdowns()` — update all `<select>` elements in the DOM with the current category list": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386483
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896533415
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784897963259
+      }
+    ],
+    "8.1 Implement `getAvailableMonths()` — extract unique \"YYYY-MM\" values from `state.transactions` dates": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386550
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896548443
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784897994081
+      }
+    ],
+    "8.2 Implement `renderMonthlySummary(yearMonth)` — filter transactions for the given month, compute totals using `calculateBalance`, update monthly income/expenses/net DOM elements, call `renderTransactionList({ month: yearMonth })` and `renderChart(filtered)`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386617
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898098368
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898448257
+      }
+    ],
+    "8.4 Populate the month-picker `<select>` with the months returned by `getAvailableMonths()` and attach a change handler that calls `renderMonthlySummary`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386683
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898107806
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898453745
+      }
+    ],
+    "9.1 Implement `applyTheme(theme)` — set `data-theme` attribute on `<html>` element; CSS handles all visual changes": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386745
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784895609346
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784895767178
+      }
+    ],
+    "9.2 Implement `toggleTheme()` — read current theme from state, flip it, call `saveSettings`, call `applyTheme`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386808
+      },
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896555320
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898003335
+      }
+    ],
+    "9.4 Attach click handler on the theme toggle button to call `toggleTheme()`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386871
+      },
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898113483
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898459140
+      }
+    ],
+    "10.1 Implement `attachEventListeners()` — wire form submit, delete button clicks (event delegation on list), category add/delete buttons, month-picker change, theme toggle button": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894386959
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898467121
+      },
+      {
+        "executionId": "ac080ab5-a19d-4bb9-a95b-3bf0c62168c8",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784899705605
+      }
+    ],
+    "10.2 Complete `initApp` to call in order: load all state → `applyTheme` → `populateCategoryDropdowns` → `renderBalance` → `renderTransactionList` → `renderChart` → `renderMonthlySummary` → `attachEventListeners`": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894387064
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898472871
+      },
+      {
+        "executionId": "ac080ab5-a19d-4bb9-a95b-3bf0c62168c8",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784899713014
+      }
+    ],
+    "10.3 Implement `showStorageError()` as a non-blocking toast notification displaying \"Could not save data. Storage may be unavailable.\"": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894387153
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898478367
+      },
+      {
+        "executionId": "ac080ab5-a19d-4bb9-a95b-3bf0c62168c8",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784899720527
+      }
+    ],
+    "11. Implement responsive CSS and mobile layout": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894387224
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898483656
+      },
+      {
+        "executionId": "ac080ab5-a19d-4bb9-a95b-3bf0c62168c8",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784899794224
+      }
+    ],
+    "12. Final checkpoint — Ensure all tests pass, ask the user if questions arise.": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894387314
+      },
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898490680
+      },
+      {
+        "executionId": "ac080ab5-a19d-4bb9-a95b-3bf0c62168c8",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784899859973
+      }
+    ],
+    "2. Implement state management, Local Storage persistence, and ID generation": [
+      {
+        "executionId": "abc33546-ce75-4e6d-8970-72cdf720403b",
+        "chatSessionId": "sess_4f0e613f-098b-4ad3-8abe-523c4fd3e307",
+        "timestamp": 1784894625970
+      }
+    ],
+    "4. Implement core transaction and balance logic": [
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896506585
+      }
+    ],
+    "3. Implement transaction validation and form handling": [
+      {
+        "executionId": "17d35e4d-a08e-4193-b241-13369b47feee",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784896520820
+      }
+    ],
+    "6. Implement rendering functions": [
+      {
+        "executionId": "dc2d6d83-d1f8-4246-9bad-cf73c19f7e67",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784897986246
+      }
+    ],
+    "7. Implement Category Manager (custom categories optional feature)": [
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898441580
+      }
+    ],
+    "8. Implement Monthly Summary View (optional feature)": [
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898453902
+      }
+    ],
+    "9. Implement Theme Toggle (optional feature)": [
+      {
+        "executionId": "0754b4c4-5a35-4fa7-80da-2e6714aded84",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784898459299
+      }
+    ],
+    "10. Wire all event listeners and complete `initApp`": [
+      {
+        "executionId": "ac080ab5-a19d-4bb9-a95b-3bf0c62168c8",
+        "chatSessionId": "sess_d4b16711-a321-4ee2-9917-80f7638814a4",
+        "timestamp": 1784899720692
+      }
+    ]
+  }
+}

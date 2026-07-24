@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Expense and Budget Visualizer — track income and expenses locally in your browser." />
+  <title>Expense &amp; Budget Visualizer</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       HEADER — Balance Panel + Theme Toggle
+  ====================================================================== -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+
+      <!-- Balance Panel -->
+      <section class="balance-panel" aria-label="Balance summary">
+        <h1 class="app-title">Expense &amp; Budget Visualizer</h1>
+
+        <div class="balance-grid">
+          <div class="balance-total">
+            <span class="balance-label">Total Balance</span>
+            <span id="balance-amount" class="balance-amount" aria-live="polite" aria-atomic="true">$0.00</span>
+          </div>
+
+          <div class="balance-details">
+            <div class="balance-detail">
+              <span class="balance-detail-label">Income</span>
+              <span id="total-income" class="balance-detail-value positive" aria-live="polite">$0.00</span>
+            </div>
+            <div class="balance-detail">
+              <span class="balance-detail-label">Expenses</span>
+              <span id="total-expenses" class="balance-detail-value negative" aria-live="polite">$0.00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Theme Toggle -->
+      <button
+        id="theme-toggle"
+        class="theme-toggle-btn"
+        type="button"
+        aria-label="Switch to dark theme"
+        title="Toggle dark/light theme"
+      >
+        <span class="theme-icon theme-icon--light" aria-hidden="true">☀️</span>
+        <span class="theme-icon theme-icon--dark" aria-hidden="true">🌙</span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN CONTENT
+  ====================================================================== -->
+  <main id="main-content" class="main-content">
+
+    <!-- -----------------------------------------------------------------
+         ADD TRANSACTION FORM
+    ------------------------------------------------------------------ -->
+    <section class="form-section" aria-labelledby="form-heading">
+      <h2 id="form-heading" class="section-heading">Add Transaction</h2>
+
+      <form id="transaction-form" class="transaction-form" novalidate aria-describedby="form-instructions">
+        <p id="form-instructions" class="sr-only">
+          Fill in the fields below and click "Add Transaction" to record a new income or expense entry.
+        </p>
+
+        <!-- Description -->
+        <div class="form-group">
+          <label for="description" class="form-label">Description <span aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="description"
+            name="description"
+            class="form-input"
+            placeholder="e.g. Grocery run"
+            maxlength="100"
+            autocomplete="off"
+            required
+            aria-required="true"
+            aria-describedby="description-error"
+          />
+          <span id="description-error" class="field-error" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Amount -->
+        <div class="form-group">
+          <label for="amount" class="form-label">Amount <span aria-hidden="true">*</span></label>
+          <input
+            type="number"
+            id="amount"
+            name="amount"
+            class="form-input"
+            placeholder="0.00"
+            min="0.01"
+            step="0.01"
+            required
+            aria-required="true"
+            aria-describedby="amount-error"
+          />
+          <span id="amount-error" class="field-error" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Transaction Type -->
+        <div class="form-group">
+          <label for="type" class="form-label">Type <span aria-hidden="true">*</span></label>
+          <select
+            id="type"
+            name="type"
+            class="form-select"
+            required
+            aria-required="true"
+            aria-describedby="type-error"
+          >
+            <option value="">-- Select type --</option>
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+          </select>
+          <span id="type-error" class="field-error" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Category -->
+        <div class="form-group">
+          <label for="category" class="form-label">Category <span aria-hidden="true">*</span></label>
+          <select
+            id="category"
+            name="category"
+            class="form-select"
+            required
+            aria-required="true"
+            aria-describedby="category-error"
+          >
+            <option value="">-- Select category --</option>
+          </select>
+          <span id="category-error" class="field-error" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Date -->
+        <div class="form-group">
+          <label for="date" class="form-label">Date <span aria-hidden="true">*</span></label>
+          <input
+            type="date"
+            id="date"
+            name="date"
+            class="form-input"
+            required
+            aria-required="true"
+            aria-describedby="date-error"
+          />
+          <span id="date-error" class="field-error" role="alert" aria-live="polite"></span>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn btn--primary btn--full-width">Add Transaction</button>
+      </form>
+    </section>
+
+    <!-- -----------------------------------------------------------------
+         MONTHLY SUMMARY
+    ------------------------------------------------------------------ -->
+    <section class="monthly-section" aria-labelledby="monthly-heading">
+      <h2 id="monthly-heading" class="section-heading">Monthly Summary</h2>
+
+      <div class="month-picker-wrapper">
+        <label for="month-picker" class="form-label">Filter by month</label>
+        <select
+          id="month-picker"
+          class="form-select"
+          aria-label="Select month to filter transactions and chart"
+        >
+          <option value="">All months</option>
+        </select>
+      </div>
+
+      <div class="monthly-stats" aria-label="Monthly totals">
+        <div class="monthly-stat">
+          <span class="monthly-stat-label">Income</span>
+          <span id="monthly-income" class="monthly-stat-value positive" aria-live="polite">$0.00</span>
+        </div>
+        <div class="monthly-stat">
+          <span class="monthly-stat-label">Expenses</span>
+          <span id="monthly-expenses" class="monthly-stat-value negative" aria-live="polite">$0.00</span>
+        </div>
+        <div class="monthly-stat">
+          <span class="monthly-stat-label">Net</span>
+          <span id="monthly-net" class="monthly-stat-value" aria-live="polite">$0.00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- -----------------------------------------------------------------
+         SPENDING CHART
+    ------------------------------------------------------------------ -->
+    <section class="chart-section" aria-labelledby="chart-heading">
+      <h2 id="chart-heading" class="section-heading">Spending by Category</h2>
+
+      <div class="chart-container" role="img" aria-label="Donut chart of spending by category">
+        <canvas
+          id="spending-chart"
+          width="300"
+          height="300"
+          aria-label="Spending breakdown donut chart"
+        ></canvas>
+
+        <!-- Fallback message for browsers without Canvas support (hidden by default) -->
+        <p id="chart-fallback" class="chart-fallback" hidden>
+          Chart not supported in this browser.
+        </p>
+      </div>
+
+      <div id="chart-legend" class="chart-legend" aria-label="Chart legend"></div>
+    </section>
+
+    <!-- -----------------------------------------------------------------
+         CATEGORY MANAGER
+    ------------------------------------------------------------------ -->
+    <section class="category-section" aria-labelledby="category-heading">
+      <h2 id="category-heading" class="section-heading">Categories</h2>
+
+      <div class="category-add">
+        <label for="category-name-input" class="form-label">New category name</label>
+        <div class="category-add-row">
+          <input
+            type="text"
+            id="category-name-input"
+            class="form-input"
+            placeholder="e.g. Subscriptions"
+            maxlength="30"
+            aria-describedby="category-name-error"
+            autocomplete="off"
+          />
+          <button
+            id="add-category-btn"
+            type="button"
+            class="btn btn--secondary"
+            aria-label="Add new category"
+          >
+            Add
+          </button>
+        </div>
+        <span id="category-name-error" class="field-error" role="alert" aria-live="polite"></span>
+      </div>
+
+      <ul id="category-list" class="category-list" aria-label="Existing categories" role="list">
+        <!-- Populated by JavaScript -->
+      </ul>
+    </section>
+
+    <!-- -----------------------------------------------------------------
+         TRANSACTION HISTORY LIST
+    ------------------------------------------------------------------ -->
+    <section class="list-section" aria-labelledby="list-heading">
+      <h2 id="list-heading" class="section-heading">Transaction History</h2>
+
+      <ul
+        id="transaction-list"
+        class="transaction-list"
+        aria-label="Transaction history"
+        aria-live="polite"
+        role="list"
+      >
+        <!-- Populated by JavaScript; empty-state message shown when empty -->
+        <li class="transaction-empty">No transactions yet. Add one above!</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+  ====================================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <p class="footer-text">Expense &amp; Budget Visualizer — data stored locally in your browser.</p>
+  </footer>
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION (Storage errors, non-blocking)
+  ====================================================================== -->
+  <div
+    id="storage-error-toast"
+    class="toast"
+    role="alert"
+    aria-live="assertive"
+    aria-atomic="true"
+    hidden
+  >
+    <span class="toast-message">Could not save data. Storage may be unavailable.</span>
+    <button class="toast-close" type="button" aria-label="Dismiss notification">✕</button>
+  </div>
+
+  <!-- App script — loaded last so DOM is available -->
+  <script src="js/app.js"></script>
+</body>
+</html>
